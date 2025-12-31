@@ -12,7 +12,7 @@
     "react-dom": "^16.13.1",
     "react-materialize": "^3.5.9",
     "react-moment": "^0.9.7",
-    "react-scripts": "3.4.1"
+    "react-scripts": "5.0.1"
   },
   "scripts": {
     "start": "react-scripts start",
@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "concurrently": "^5.1.0",
-    "json-server": "^0.16.1"
+    "json-server": "^0.16.3"
   },
   "proxy": "http://localhost:5000"
 }
